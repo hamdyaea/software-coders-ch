@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://software-coders.ch/</loc></url>
-  <url><loc>https://software-coders.ch/formations/linux/</loc></url>
-  <url><loc>https://software-coders.ch/formations/python/</loc></url>
-  <url><loc>https://software-coders.ch/formations/cybersecurite/</loc></url>
+  <url><loc>https://software-coders.ch/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/linux/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/python/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/cybersecurite/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://software-coders.ch/formations/autres/</loc></url>
-  <url><loc>https://software-coders.ch/formations/rust/</loc></url>
-  <url><loc>https://software-coders.ch/formations/bash/</loc></url>
-  <url><loc>https://software-coders.ch/formations/go/</loc></url>
-  <url><loc>https://software-coders.ch/formations/julia/</loc></url>
+  <url><loc>https://software-coders.ch/formations/rust/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/bash/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/go/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://software-coders.ch/formations/julia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://software-coders.ch/hamdy-abou-el-anein/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://software-coders.ch/formations/</loc></url>
+  <url><loc>https://software-coders.ch/formations/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
